@@ -49,3 +49,6 @@ next-env.d.ts
 db/seed.sql
 db/backups/
 db/seed.prod.sql
+
+# videos stay local (too large to push reliably); regenerate with npm run media
+/public/media/video/
