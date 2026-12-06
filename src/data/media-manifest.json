@@ -1,0 +1,214 @@
+{
+  "squad-photo": {
+    "alt": "The full Marine Mada squad gathered on the pitch on tournament day",
+    "width": 1672,
+    "height": 941,
+    "widths": [
+      480,
+      960,
+      1600,
+      1672
+    ],
+    "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoQAAkAA4BaJQBOgCIgvHfmAAD+lEvS2eKKhJoN3xnAqX+qLcPcgrSlJzwLglU8xWHd0qvDM0Wxj6cAAAA=",
+    "color": "rgb(104,168,232)"
+  },
+  "coach-watching": {
+    "alt": "The Marine Mada coaching staff on the pitch",
+    "width": 644,
+    "height": 636,
+    "widths": [
+      480,
+      644
+    ],
+    "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAwAgCdASoQABAAA4BaJZgCdAYstuNmnPNTAAD+64r9kM9gG+RTdpsb2KZbl+Qq/vnLy6qzNvXokVpDeP/+KlbUY83yn0kEbD30GwOlKUnVfPkniKF2U6K+UDEqRiyT153fma4QRPVwVsfshBQdjK4xY6OAAA==",
+    "color": "rgb(8,8,8)"
+  },
+  "senior-match": {
+    "alt": "The whole Marine Mada squad lined up on tournament day",
+    "width": 644,
+    "height": 636,
+    "widths": [
+      480,
+      644
+    ],
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQABAAA4BaJQBOgB9S/hqulgAA/tgYzRi09jr/dEZXsjQDHelCpZd5ZGlLlws1/tod4/olYVp1ksbvvzwLn/zAxoKC2glTWGOR1YHgAAA=",
+    "color": "rgb(120,120,104)"
+  },
+  "goalkeeper": {
+    "alt": "Players present the new Marine Mada kit",
+    "width": 644,
+    "height": 636,
+    "widths": [
+      480,
+      644
+    ],
+    "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABQAgCdASoQABAAA4BaJYwCdAYt9kyqA8NSuAAA/vBMYpXsFfSPUD5rvyP+Pr9rW632+iv1HzuRzc03LjccvkHYmDa5mg15bfPytKJse3c1wc+XrPa62E7uNt5OR/NksvzHpXrsKj6scjYErtVjShCvFtTFQvKPZzMWFGL1lE4kgAAA",
+    "color": "rgb(8,8,8)"
+  },
+  "drill-green": {
+    "alt": "Young players gather before a match",
+    "width": 644,
+    "height": 636,
+    "widths": [
+      480,
+      644
+    ],
+    "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwAgCdASoQABAAA4BaJYgC7AYvhtbX0M5oAAD85YPoYt0mySENcGw8jViN0iofyso397ub1NtHzrN3ShZTclikqZ2uHkwYwftk0xLVRX+Tp/TXVAxIrgXBGF0DH83jNdeyncnLXVIsG1LH1PSmLqpeJ9t7apmQD8wtbqSf8wIAAA==",
+    "color": "rgb(8,8,8)"
+  },
+  "team-talk": {
+    "alt": "Players listen to a talk in the club's lecture room",
+    "width": 832,
+    "height": 464,
+    "widths": [
+      480,
+      832
+    ],
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoQAAkAA4BaJQBOgButputiS/AA/psJfdXoOIKLr4gI5dseEcq92xEhh9uoFTA6qvCgtVQ/PdyvF7PE687S0LOvb7bvP4G93k7ra+id21TUN1yhLHhAKwAA",
+    "color": "rgb(168,136,104)"
+  },
+  "stand": {
+    "alt": "A full lecture room of Marine Mada players",
+    "width": 832,
+    "height": 464,
+    "widths": [
+      480,
+      832
+    ],
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoQAAkAA4BaJQBOgBdZ/KMiAADgAB8x8Utj1nBI803kVOJ5mOqxyiyeVOICpKbeH7ompoL8f5DgewXr/g8PkcRAmDpLLyerxPmkNgww9vZGfAAA",
+    "color": "rgb(168,136,120)"
+  },
+  "mannequins": {
+    "alt": "Players in club kit at an educational session",
+    "width": 832,
+    "height": 464,
+    "widths": [
+      480,
+      832
+    ],
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoQAAkAA4BaJQBOgMVu3HzRv52wcAD+6GsJG+DZHazS9BfgfhNuoKZmKzlaO3a60KCsHkMURSasW+0TX2UALyJ/8Hjp+PgqktgJJIi4Jm3pu2TkAAA=",
+    "color": "rgb(248,248,248)"
+  },
+  "duel": {
+    "alt": "Players run through a speed and agility drill",
+    "width": 472,
+    "height": 850,
+    "widths": [
+      472
+    ],
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQBACdASoQAB0APu1iqU2ppaOiMAgBMB2JZgCdAB6UPyxBmQ7WGWCdNAD+kH/ByMyOYkIIONt3SmEWBmT5xcL/ds+EBPXqsTRHqsUQc8eiFTPrSlwMJEXirbIu4sOtwAA=",
+    "color": "rgb(136,152,120)"
+  },
+  "cone-dribble": {
+    "alt": "Cones laid out for a dribbling drill on the club pitch",
+    "width": 472,
+    "height": 850,
+    "widths": [
+      472
+    ],
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQBACdASoQAB0APu1iqU2ppaQiMAgBMB2JZgC7ACHNFCbkIWaYc+y16OQAAP3LJmRMUgnYZ1i8x1k7xZiPZ/F3WLfs3eqp/jpw9kRumhTBsoEOUoeIxa0gDWiwfOrpAAA=",
+    "color": "rgb(120,120,104)"
+  },
+  "equipment": {
+    "alt": "Training rings and cones on the club pitch",
+    "width": 472,
+    "height": 850,
+    "widths": [
+      472
+    ],
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoQAB0APu1iqU2ppaOiMAgBMB2JZACdOUAA40aq4xhmHNAAAP6P+78fBgcXaOmcGBdhqeJ1/PbY7tO1U1b+vkSgLJahRJcjVoiD3F8t5B26Nqzn4IWKgAAA",
+    "color": "rgb(136,152,120)"
+  },
+  "sprint": {
+    "alt": "A coach leads players through a training circuit",
+    "width": 464,
+    "height": 832,
+    "widths": [
+      464
+    ],
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoQAB0APu1iqU2ppaOiMAgBMB2JZgB3AARXNDra6gupsXIRMAD+UM67lhfeEOuj65an+7dVhyDYF0+P/WprNh3/1I8JYbJDu6kPM2jmUpFvHgQeWqsKAAAA",
+    "color": "rgb(120,136,120)"
+  },
+  "hurdles": {
+    "alt": "Players clear mini hurdles in a footwork drill",
+    "width": 464,
+    "height": 832,
+    "widths": [
+      464
+    ],
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAwCdASoQAB0APu1iqU2ppaOiMAgBMB2JZACdACHPee+kLRFGlAAA/otTTBadqseh9qzUwQTXQnx1LE9Xg2jLE98CS/xxTBfZwyfz/TK6rlagecd4Q7VNRbFwAA==",
+    "color": "rgb(152,168,136)"
+  },
+  "discs": {
+    "alt": "Players working through a footwork drill",
+    "width": 464,
+    "height": 832,
+    "widths": [
+      464
+    ],
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABQAwCdASoQAB0APu1iqU2ppaOiMAgBMB2JYgCdACHiIIOLEAD+j95UnipYDJhbLpsZR8agxmcF1Vc2Ck8dsAU1b+w6mGGNWknb5/iMAAk9oi3gHUFPGUx8PL3wAA==",
+    "color": "rgb(136,152,120)"
+  },
+  "indoor-drill": {
+    "alt": "Players do push-ups during a strength session in the gym",
+    "width": 464,
+    "height": 832,
+    "widths": [
+      464
+    ],
+    "blur": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAACwBACdASoQAB0APu1iqU2ppaQiMAgBMB2JbACdMoCiTCuwvAoo+92ai/RKjKcAAP7ognuLIu/3Qw0s06qETlSRzSjJmXqEkhmT+k8F/aPB/Be5cLDriG2IFIQYyGXIvfwAIjMsX1pVjKOFJsXNoVqz+Ka4PqeTi4y1R2Myzw/J6cz3x7uExjD95w0g/qDAAqKMRolf9I39m2xp9W6p6gF4ByM+KxWwlTuaSWffcqZThD5uk+fBCUryXmmIVN4dpJQCQQAA",
+    "color": "rgb(248,248,248)"
+  },
+  "agility-ladder": {
+    "alt": "The fitness coach explains an exercise in the gym",
+    "width": 464,
+    "height": 832,
+    "widths": [
+      464
+    ],
+    "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAACwBACdASoQAB0APu1iqU2ppaOiMAgBMB2JagCdMoAlwRZQLVfBseUIP8VSwEuAAP7yW6dt0zPC+L3daEOQV7KMLLgSaY582xLtvXUuiwQuh3JnZBQB7RvjvxfsodBaWJvTe4aEcWHqJIpAeDF4L28jZG9lp0OEBJrL03pO1xi1masnwg/wQENOd5QtLcUbtpN58ONE4aoXdQwV5e11B00hMhAGy84SwIM5J9XA2hIHgSBgjm8/HLO4FgAAAA==",
+    "color": "rgb(248,248,248)"
+  },
+  "locker-room": {
+    "alt": "A strength-and-conditioning session in the gym",
+    "width": 464,
+    "height": 832,
+    "widths": [
+      464
+    ],
+    "blur": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAADwBACdASoQAB0APu1iqU2ppaOiMAgBMB2JbACdMoR4GdDRDXBw2przlL+tGXBrB+AA/fBBUh7kCodzBCd+FtuGsmvqHgj3XVlpRMjxjJGLQT+ivIjBsd1MNXQX+V/PdFn6Ffev+n/fzXXdYiQXuJtTYX/Tzj/vwerUa5xbjUN57cIcbHD0LpSxwulyjMy6b9+GhjsT7kCrEden75WemcXHPbmoH87gLwAAAA==",
+    "color": "rgb(136,168,184)"
+  },
+  "dugout": {
+    "alt": "Players rest together on a team trip",
+    "width": 464,
+    "height": 832,
+    "widths": [
+      464
+    ],
+    "blur": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAACQBACdASoQAB0APu1kqU2ppaQiMAgBMB2JbACdAYu4jBh0xZlLpT0lRxsuamgA/rIuSbdWxwFvYNUZudVm9rVWTTksh9TOJ96ZhIs0c+uHsicvKCn7z0ZX27o1iAA8a8emmSVQlMASpMgL0Nd931U3kWB4PCovG85/guYPnILyc+fn1RTqr/a1Ov0Ln3usi3Qz6OSN48+JtH8cdsQ+GGibYSQmMNc6ffEMH3/fLqYiFduCZ7a/aiijP4/54vbc/F7HYQYzF2Or+IrlsX99o2WiC2FVQONliPuHdwLW3WHAAA==",
+    "color": "rgb(136,136,136)"
+  },
+  "match-balls": {
+    "alt": "Drums and music by the pitch on matchday",
+    "width": 848,
+    "height": 478,
+    "widths": [
+      480,
+      848
+    ],
+    "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoQAAkAA4BaJZQC7ADRnUq4WwAA/FmU2wgbs6qypVeKd8MtL6Vel7EuLk85SgzY0X/NdZoxQz+9SnhshlzU0Ib0AAA=",
+    "color": "rgb(8,8,24)"
+  },
+  "bench-kids": {
+    "alt": "Young players sit along the pitch on a selection day",
+    "width": 832,
+    "height": 464,
+    "widths": [
+      480,
+      832
+    ],
+    "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAkAA4BaJZgCdADia26AAAD+J1iC9JPtnKX0YYZoLmC5V0YKytw7lBpCBXqHHqbH2ufoAMOXWlGUwkHIPUAA",
+    "color": "rgb(120,136,120)"
+  }
+}

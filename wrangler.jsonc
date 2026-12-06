@@ -1,0 +1,40 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "marine-mada-academy",
+  "main": "worker.ts",
+  "compatibility_date": "2026-09-30",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "marine-mada-academy" }],
+  "observability": { "enabled": true },
+  // The club domain (zone on this Cloudflare account). www and workers.dev redirect to it (worker.ts).
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "marinemadasc.com", "custom_domain": true },
+    { "pattern": "www.marinemadasc.com", "custom_domain": true }
+  ],
+
+  // ── Phase 2 data layer ───────────────────────────────────────────
+  // Create with: wrangler d1 create marine-mada-db  → paste the id below
+  "d1_databases": [
+    { "binding": "DB", "database_name": "marine-mada-db", "database_id": "084743b1-c1de-43d4-83cf-b0049676ceb2", "migrations_dir": "db/migrations" }
+  ],
+  "r2_buckets": [
+    // Next.js incremental cache (ISR)
+    { "binding": "NEXT_INC_CACHE_R2_BUCKET", "bucket_name": "marine-mada-opennext-cache" },
+    // Public gallery / website media (served via CDN)
+    { "binding": "MEDIA_PUBLIC", "bucket_name": "marine-mada-media-public" },
+    // Private player media — only served through signed, permission-checked routes
+    { "binding": "MEDIA_PRIVATE", "bucket_name": "marine-mada-media-private" }
+  ],
+  "vars": {
+    "NEXT_PUBLIC_SITE_URL": "https://marinemadasc.com",
+    // Demo conveniences (one-click demo logins). "1" only for a demo copy with the demo dataset.
+    "DEMO_MODE": "0",
+    // Web Push (training reminders). The private key is a secret: npx wrangler secret put VAPID_PRIVATE_KEY
+    "VAPID_PUBLIC_KEY": "BMY4TYQRbz-DSfG1Bh1TqtCuuS0BhDNKuPWEqh_GKM2iX8TsB9h94hK8Aq4HzktquXCy9owTo8OBua2nMMMAnSE",
+    "VAPID_SUBJECT": "mailto:marinemadaclub@gmail.com"
+  },
+  // Training reminders: every 10 minutes, push a reminder for sessions starting in ~5 hours (worker.ts)
+  "triggers": { "crons": ["*/10 * * * *"] }
+}

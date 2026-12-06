@@ -1,0 +1,296 @@
+@import "tailwindcss";
+
+/* ───────────────────────────────────────────────────────────────
+   MARINE MADA — Design tokens
+   Light, editorial. The page sits on the crest's silver-white
+   background; maroon (shield) leads, gold (lettering) accents.
+   Naming: "paper-*" = surfaces (950 = page), "fg" = ink/text.
+   ─────────────────────────────────────────────────────────────── */
+@theme {
+  --color-paper-950: #ececee; /* page — the logo's background */
+  --color-paper-900: #f5f5f6; /* raised section */
+  --color-paper-850: #fbfbfb; /* card */
+  --color-paper-800: #e3e2e5; /* fill / hover */
+  --color-paper-700: #d7d5d9;
+  --color-paper-600: #c5c2c7;
+  --color-paper-500: #9d999f;
+
+  --color-fg: #220b10;
+  --color-fg-dim: #4b3a3e;
+  --color-mute: #76696c;
+  --color-faint: #9b9093;
+
+  /* Brand — from the crest: maroon shield, gold lettering */
+  --color-accent: #7a1527;
+  --color-accent-bright: #9a1d33;
+  --color-gold: #b48a4c;
+  --color-gold-light: #d9bd85;
+  --color-maroon: #6b1424;
+  --color-maroon-bright: #8e1d31;
+  --color-maroon-deep: #3a0b14;
+  --color-cream: #efe6d6;
+  /* On-dark text (video, photography, maroon panels) */
+  --color-snow: #f8f5f0;
+  --color-on-accent: #f8f5f0; /* text on accent fills */
+  --color-night: #14080b;
+  /* Signal red — live indicators & alerts only */
+  --color-red: #d4233a;
+  --color-pitch: #1d5b3a;
+  --color-pitch-line: #e9f2ea;
+
+  --color-present: #1c9a58;
+  --color-absent: #d0303d;
+  --color-late: #c4840e;
+
+  --font-display: var(--font-archivo), "Arial Narrow", sans-serif;
+  --font-sans: var(--font-archivo), var(--font-alexandria), system-ui, sans-serif;
+  /* Labels use the text face (small caps-style tracking) — calmer than a mono */
+  --font-mono: var(--font-archivo), var(--font-alexandria), system-ui, sans-serif;
+  --font-code: var(--font-jetbrains), ui-monospace, monospace;
+  --font-serif: var(--font-instrument), Georgia, serif;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
+
+  --breakpoint-xs: 26rem;
+  --breakpoint-3xl: 112rem;
+}
+
+:root {
+  --gutter: clamp(1rem, 4vw, 3.5rem);
+  --nav-h: 5.75rem;
+  --line: rgb(34 11 16 / 0.1);
+  --line-strong: rgb(34 11 16 / 0.2);
+  color-scheme: light;
+}
+
+/* Arabic: Alexandria everywhere (named after the academy's home city, as it happens) */
+html[dir="rtl"] {
+  --font-display: var(--font-alexandria), sans-serif;
+  --font-sans: var(--font-alexandria), system-ui, sans-serif;
+  --font-serif: var(--font-alexandria), sans-serif;
+}
+/* Letter-spacing breaks Arabic joining — Latin tracking never carries over */
+html[dir="rtl"] body * { letter-spacing: 0 !important; }
+html[dir="rtl"] .font-serif { font-style: normal; font-weight: 700; }
+/* Directional icons (arrows, chevrons) point the other way in RTL */
+html[dir="rtl"] .rtl-flip { transform: scaleX(-1); }
+
+html {
+  background: var(--color-paper-950);
+  color: var(--color-fg);
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background: var(--color-paper-950);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+html[dir="ltr"] body { font-feature-settings: "ss01", "cv11"; }
+body { line-height: 1.6; }
+
+::selection {
+  background: var(--color-accent);
+  color: var(--color-snow);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent-bright);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: clip; }
+
+/* ── Typography primitives ─────────────────────────────────────── */
+@utility font-display {
+  font-family: var(--font-display);
+  font-stretch: 100%;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  [dir="rtl"] & { font-weight: 700; line-height: 1.4; letter-spacing: 0; }
+}
+
+@utility font-wide {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+/* Arabic display glyphs are wider and taller than condensed Latin caps — scale down */
+/* A restrained type scale (≈1.25 ratio) — headings guide, they don't shout */
+@utility text-mega {
+  font-size: clamp(2.25rem, 5vw, 4rem);
+  [dir="rtl"] & { font-size: clamp(1.9rem, 4vw, 3.25rem); }
+}
+@utility text-giant {
+  font-size: clamp(1.9rem, 3.6vw, 3rem);
+  [dir="rtl"] & { font-size: clamp(1.65rem, 3vw, 2.5rem); }
+}
+@utility text-huge {
+  font-size: clamp(1.6rem, 2.6vw, 2.25rem);
+  [dir="rtl"] & { font-size: clamp(1.45rem, 2.2vw, 1.9rem); }
+}
+@utility text-big {
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
+  [dir="rtl"] & { font-size: clamp(1.25rem, 1.8vw, 1.5rem); }
+}
+
+@utility eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  [dir="rtl"] & { font-size: 0.85rem; }
+}
+
+/* Shared card surface: soft border, quiet shadow, rounded corners */
+@utility card {
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid var(--line);
+  background: var(--color-paper-850);
+  box-shadow: 0 1px 2px rgb(34 11 16 / 0.04), 0 8px 24px -16px rgb(34 11 16 / 0.18);
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@utility gutter {
+  padding-inline: var(--gutter);
+}
+
+@utility hairline {
+  border-color: var(--line);
+}
+
+@utility text-outline {
+  color: var(--color-accent);
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
+
+@utility grain {
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.05;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+}
+
+/* ── Dark & maroon islands ─────────────────────────────────────
+   Re-point the tokens so every utility inside flips: the hero film,
+   the trophy vitrine and the footer sit on dark/maroon grounds. */
+.theme-dark {
+  --color-paper-950: #12070a;
+  --color-paper-900: #1a0b0f;
+  --color-paper-850: #221015;
+  --color-paper-800: #2c151b;
+  --color-paper-700: #3a1d24;
+  --color-paper-600: #4d2a32;
+  --color-paper-500: #6e4c53;
+  --color-fg: #f8f4ee;
+  --color-fg-dim: #d9d0c9;
+  --color-mute: #a89a96;
+  --color-faint: #7d6f6c;
+  --color-accent: #d9bd85;
+  --color-accent-bright: #ecd29f;
+  --color-gold: #d9bd85;
+  --line: rgb(255 255 255 / 0.1);
+  color: var(--color-fg);
+  color-scheme: dark;
+}
+.theme-maroon {
+  --color-paper-950: #5a1120;
+  --color-paper-900: #651527;
+  --color-paper-850: #70182c;
+  --color-paper-800: #7b1c32;
+  --color-paper-700: #8a2540;
+  --color-paper-600: #9e3550;
+  --color-paper-500: #b8667a;
+  --color-fg: #f7efe3;
+  --color-fg-dim: #e6d6c6;
+  --color-mute: #cdb3a6;
+  --color-faint: #b0907f;
+  --color-accent: #e2c58e;
+  --color-accent-bright: #f0d9a8;
+  --color-gold: #e2c58e;
+  --line: rgb(255 255 255 / 0.12);
+  color: var(--color-fg);
+  color-scheme: dark;
+}
+/* Primary buttons on dark grounds: gold with dark ink */
+.theme-dark, .theme-maroon { --color-on-accent: #1f0a0f; }
+
+/* Elements revealed by GSAP start hidden only once JS has booted,
+   so no-JS / reduced-motion visitors always see content. */
+html.js [data-reveal] { opacity: 0; }
+html.js.reduced [data-reveal] { opacity: 1; }
+
+.split-line { overflow: clip; padding-bottom: 0.06em; margin-bottom: -0.06em; }
+html[dir="rtl"] .split-line { padding-block: 0.12em 0.22em; margin-block: -0.12em -0.22em; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Intro film: only shown when the pre-paint script opted in */
+html[data-intro="play"] .intro-overlay { display: block; }
+html[data-intro="play"] .site-nav { opacity: 0; pointer-events: none; }
+html[data-intro="play"] [data-hero-content] { visibility: hidden; }
+html[data-intro="play"] { overflow: hidden; }
+
+@keyframes scroll-cue {
+  0% { transform: translateY(-100%); }
+  60%, 100% { transform: translateY(300%); }
+}
+@keyframes toast-in {
+  from { opacity: 0; transform: translateY(12px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes marquee {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-50%, 0, 0); }
+}
+@keyframes marquee-rtl {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(50%, 0, 0); }
+}
+/* Slow push-in for hero stills */
+@keyframes kenburns {
+  from { transform: scale(1.02); }
+  to { transform: scale(1.16); }
+}
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.35; transform: scale(0.8); }
+}
+@keyframes skeleton {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
